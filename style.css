@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(23, 30, 43);
+}
+
+header{
+    color:rgb(23, 30, 43) ;
+}
+form{
+    color:whitesmoke;
+    background-color:rgb(95, 109, 138);
+}
+
+footer{
+    color: aliceblue;
+}
+
+h1{
+    font-family:Montserrat;
+    color: aliceblue;
+    letter-spacing: 3px;
+}
+
+.container {
+            display: flex;
+            align-items: center;
+            gap: 800px; /* space between image and h1 */
+        }
+
+        #firstline{
+            text-align: right;
+        }
+
+        form{
+            gap: 100px;
+        }
